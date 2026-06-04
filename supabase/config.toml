@@ -7,3 +7,14 @@ verify_jwt = true
 
 [functions.extract-tasks]
 verify_jwt = true
+
+# OAuth start/callback run in a browser redirect and can't carry the Supabase
+# JWT, so they self-verify (via ?token= and the OAuth `state` respectively).
+[functions.google-oauth-start]
+verify_jwt = false
+
+[functions.google-oauth-callback]
+verify_jwt = false
+
+[functions.sync-calendar]
+verify_jwt = true
