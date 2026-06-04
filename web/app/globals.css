@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+  background-color: #0b1020;
+  color: #f5f7ff;
+  -webkit-tap-highlight-color: transparent;
+  /* Respect the iPhone notch / home indicator when installed to home screen. */
+  padding: env(safe-area-inset-top) env(safe-area-inset-right)
+    env(safe-area-inset-bottom) env(safe-area-inset-left);
+}
+
+/* Prevent text selection flicker on tap-and-hold for app-like feel. */
+button {
+  user-select: none;
+}
