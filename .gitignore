@@ -38,3 +38,6 @@ yarn-error.*
 .idea/
 .vscode/
 *.swp
+
+# Claude Code (worktrees, local agent state)
+.claude/
