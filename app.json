@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "AI Co-pilot",
+    "slug": "ai-co-pilot",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "scheme": "aicopilot",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#0B1020"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "us.nahak.aicopilot",
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "AI Co-pilot uses the microphone so you can speak your to-do items out loud."
+      }
+    },
+    "android": {
+      "package": "us.nahak.aicopilot",
+      "permissions": ["RECORD_AUDIO"]
+    },
+    "plugins": ["expo-router"],
+    "extra": {
+      "supabaseUrl": "",
+      "supabaseAnonKey": ""
+    }
+  }
+}
